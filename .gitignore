@@ -1,0 +1,11 @@
+.env
+cookies.txt
+*.cookies
+output/
+models/
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.vscode/
+tempCodeRunnerFile*
