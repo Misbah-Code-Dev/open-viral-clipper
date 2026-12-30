@@ -18,7 +18,7 @@ An open-source, local-first AI studio that turns long-form YouTube videos and ga
    .venv\Scripts\activate
    pip install -r requirements.txt
    `
-3. **Run the studio:**
+3. **Run the Studio:**
    `ash
    python app.py
    `
